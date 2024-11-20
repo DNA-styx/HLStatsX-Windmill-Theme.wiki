@@ -8,7 +8,6 @@ Restart your server to apply the settings.
 
 ![image](https://github.com/user-attachments/assets/098c6a1b-eaf5-4ee3-b80c-469a5b9356ef)
 
+Then save your admin server query password to web/includes/teamspeak3/inc_ts3_settings.php
 
-Then save your admin server query password to web/include/inc_ts3admin_query_password.php
-
-![image](https://github.com/user-attachments/assets/6e255881-cc1e-490f-9690-0337c3b14401)
+![image](https://github.com/user-attachments/assets/7a3c5b60-6b7f-40be-9158-5edee49c3290)
