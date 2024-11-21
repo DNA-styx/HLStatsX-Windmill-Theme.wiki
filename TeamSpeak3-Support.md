@@ -1,5 +1,5 @@
 ## Web Admin Settings
-Use the admin panel to add your TS3 server, making sure you selectto TeamSpeak3
+Use the admin panel to add your TS3 server, making sure you select TeamSpeak3
 
 ![image](https://github.com/user-attachments/assets/2f4084a7-4b9a-4a29-be01-7ed990e770fe)
 
