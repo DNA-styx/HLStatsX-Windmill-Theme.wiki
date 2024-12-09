@@ -14,7 +14,7 @@ Details of your Steam Group Chat is queried from Steam hourly.
 
 Ensure the web server has read/write access (777) to the cache file located at ``includes\steamgroup\memberslist.xml``
 
-## How to find a Steam Group ID 
+## How to find your Steam Group's ID 
 
 To find your Steam group ID, first get the URL of your steam group. It will look something like:<br>
 ``https://steamcommunity.com/groups/nameofgroup``<br>
