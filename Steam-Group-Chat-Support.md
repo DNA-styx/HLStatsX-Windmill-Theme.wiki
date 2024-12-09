@@ -31,4 +31,7 @@ It will then show you some XML code, at the top of which will have your Steam gr
 `<groupID64>103249292485930254</groupID64>`
 
 Copy the numbers out of the groupID64 tags, that is your Group's ID.<br>
-([credit](https://my.logicservers.com/knowledgebase/78/How-to-find-a-Steam-Group-ID.html))
+
+## Sources
+- https://partner.steamgames.com/documentation/community_data
+- https://my.logicservers.com/knowledgebase/78/How-to-find-a-Steam-Group-ID.html
