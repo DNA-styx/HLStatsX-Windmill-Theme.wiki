@@ -8,5 +8,6 @@
 [%collapsible]
 ====
 . link:./Discord-Support[Discord]
-. link:./subitem4[Subitem 4]
+. link:./Mumble-Server-Support[Mumble]
+. link:./Mumble-Server-Support[Mumble]
 ====
