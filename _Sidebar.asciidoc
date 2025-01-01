@@ -1,8 +1,8 @@
-.Multi-Game Sites
+=Multi-Game Sites
 ====
 * link:./Multi%E2%80%90game-sites-%E2%80%90-change-between-game-icons-and-a-drop-down-menu[Game Icons or Dropdown]
 ====
-.Voice Server Setup
+=Voice Server Setup
 ====
 * link:./Discord-Support[Discord]
 * link:./Mumble-Server-Support[Mumble]
