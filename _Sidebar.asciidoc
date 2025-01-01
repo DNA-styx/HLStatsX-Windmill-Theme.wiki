@@ -7,6 +7,6 @@
 .Voice Servers
 [%collapsible]
 ====
-. link:./subitem3[Subitem 3]
+. link:./Discord-Support[Discord]
 . link:./subitem4[Subitem 4]
 ====
