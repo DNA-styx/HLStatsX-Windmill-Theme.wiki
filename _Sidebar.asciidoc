@@ -4,10 +4,11 @@
 . link:./subitem1[Subitem 1]
 . link:./subitem2[Subitem 2]
 ====
-.Voice Servers
+.Voice Server Setup
 [%collapsible]
 ====
 . link:./Discord-Support[Discord]
 . link:./Mumble-Server-Support[Mumble]
-. link:./Mumble-Server-Support[Mumble]
+. link:./Steam-Group-Chat-Support[Steam Group]
+. link:./TeamSpeak3-Support[TeamSpeak3]
 ====
